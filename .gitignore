@@ -1,0 +1,53 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 数据文件
+data/
+datasets/
+deduplicated_data
+alpl_train_all.csv
+alpl_train.csv
+alpl_val.csv
+temp.csv.csv
+yyb_588-7nnk1_for_tfr1_sft.csv
+yyb_588-7nnk1_htfr1_mtfr1_fc_avi-pulldown_raw_rpm0.5+.csv
+588_aa_sequences_for_sft.csv
+temp.csv
+*.tsv
+*.parquet
+
+# 模型权重
+model_checkpoints/
+
+GPT_800M/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+ESM2_models/
+
+
+
+# 日志
+logs/
+*.log
+tasks/
+exps/
+# 环境变量和密钥
+.env
+secrets/
+*.pem
+*.key
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
